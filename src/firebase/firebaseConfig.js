@@ -3,17 +3,15 @@ import { getAuth } from "firebase/auth";
 import { getFirestore } from "firebase/firestore";
 import { getStorage } from "firebase/storage";
 
-// Image wala code yahan paste karein
 const firebaseConfig = {
- apiKey: "AIzaSyBLr4r6z7y-FsXtIuPFFYdqwOuXXQuuXqA",
-  authDomain: "eventease-768fd.firebaseapp.com",
-  projectId: "eventease-768fd",
-  storageBucket: "eventease-768fd.firebasestorage.app",
-  messagingSenderId: "148333634279",
-  appId: "1:148333634279:web:f2f17be440b35551023842",
-  measurementId: "G-LME3Q06D91"
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN,
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID,
+  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET,
+  messagingSenderId: import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID,
+  appId: import.meta.env.VITE_FIREBASE_APP_ID,
+  measurementId: import.meta.env.VITE_FIREBASE_MEASUREMENT_ID
 };
-
 
 const app = initializeApp(firebaseConfig);
 export const auth = getAuth(app);
